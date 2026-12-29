@@ -7,7 +7,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class FurnikartApplication {
 
 	public static void main(String[] args) {
+
 		SpringApplication.run(FurnikartApplication.class, args);
 	}
-
 }

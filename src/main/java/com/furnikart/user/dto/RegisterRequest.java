@@ -1,10 +1,9 @@
 package com.furnikart.user.dto;
 
-import java.time.LocalDate;
-
 import com.furnikart.user.entity.Gender;
-
 import jakarta.validation.constraints.*;
+
+import java.time.LocalDate;
 
 public record RegisterRequest(
 
@@ -17,9 +16,11 @@ public record RegisterRequest(
         String password,
 
         @NotBlank
+        @Size(max = 60)
         String firstName,
 
         @NotBlank
+        @Size(max = 60)
         String lastName,
 
         @NotBlank

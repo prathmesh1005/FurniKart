@@ -38,7 +38,7 @@ public class FurnitureListing {
     private String category;
 
     @Column(nullable = false, length = 100)
-    private String condition;
+    private String fcondition;
 
     private String brand;
 

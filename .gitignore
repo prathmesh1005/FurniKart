@@ -31,3 +31,17 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Generated build directories
+target/
+${project.build.directory}/
+
+# IntelliJ configuration
+.idea/
+*.iml
+
+# Sensitive configuration
+.env
+.env.*
+application-local.properties
+application-secret.properties
